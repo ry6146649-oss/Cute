@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For You ❤️</title>
+
+<style>
+body{
+background: pink;
+font-family: Arial;
+text-align:center;
+margin-top:120px;
+}
+
+h1{
+font-size:40px;
+}
+
+button{
+font-size:22px;
+padding:10px 25px;
+margin:15px;
+border:none;
+border-radius:10px;
+}
+
+#yes{
+background:green;
+color:white;
+}
+
+#no{
+background:red;
+color:white;
+position:absolute;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Will you be my GF? ❤️</h1>
+
+<button id="yes" onclick="alert('I love you ❤️')">Yes</button>
+<button id="no">No</button>
+
+<script>
+var btn = document.getElementById("no");
+btn.addEventListener("mouseover", function() {
+btn.style.top = Math.random()*400 + "px";
+btn.style.left = Math.random()*400 + "px";
+});
+</script>
+
+</body>
+</html>
